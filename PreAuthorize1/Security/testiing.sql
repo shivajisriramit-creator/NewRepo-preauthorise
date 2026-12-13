@@ -1,0 +1,5 @@
+CREATE USER [testiing] WITHOUT LOGIN;
+
+
+GO
+
